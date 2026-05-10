@@ -1,7 +1,7 @@
 # See https://docs.github.com/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
 
 # Compiled output
-/src/app/presentation/
+#/src/app/presentation/
 /dist
 /tmp
 /out-tsc

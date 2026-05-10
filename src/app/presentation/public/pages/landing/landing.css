@@ -1,0 +1,61 @@
+body{
+
+    background-color: rgb(227, 225, 225);
+    margin: 0;
+    /* min-height: 100vh;
+    align-content: center; */
+
+    
+}
+
+.container{
+    max-width: 1200px;
+    padding: 20px;
+    margin: 0 auto;
+}
+
+.search-box{
+    /* position:relative; */
+    width: 100%;
+    max-width: 950px;
+    /* height: fit-content;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    overflow: hidden; */
+    margin: 0 auto 30px auto;
+}
+
+.search-box input{
+   width: 100%;
+   padding: 14px;
+   border-radius: 8px;
+   border: solid rgb(204, 204, 204, 100);
+}
+
+.course-grid{
+    display: grid;
+    /* grid-template-columns: repeat(auto-fit, minmax(307px, 1fr)); */
+    grid-template-columns: repeat(3, 307px);
+    /* grid-template-rows: 247px 247px 247px; */
+    gap: 20px;
+    justify-content: center;
+    /* padding: 40px; */
+}
+
+@media (max-width: 1199px) {
+    .course-grid{
+        grid-template-columns: repeat(2, 307px);
+    }
+}
+
+@media (max-width: 799px) {
+    .course-grid{
+        grid-template-columns: repeat(1, 307px);
+        max-width: 307px;
+        margin: 0 auto;
+    }
+    .card{
+        width: 100%;
+    }
+}
