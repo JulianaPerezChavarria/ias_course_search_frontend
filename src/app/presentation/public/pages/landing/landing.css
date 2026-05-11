@@ -33,6 +33,41 @@ body{
    border: solid rgb(204, 204, 204, 100);
 }
 
+.category-filters{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.filter-btn{
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    background-color: white;
+    transition: 0.3s;
+    font-weight: 500;
+}
+
+.filter-btn:hover{
+    transform: translateY(-2px);
+}
+
+.filter-btn.active{
+    background-color: black;
+    color: white;
+}
+
+.empty-state{
+    text-align: center;
+    margin-top: 40px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
 .course-grid{
     display: grid;
     /* grid-template-columns: repeat(auto-fit, minmax(307px, 1fr)); */

@@ -4,19 +4,29 @@
         <input type="text" placeholder="🔍 Buscar Cursos...">
     </div>
 
+    <div class="category-filter">
+        <button class="filter-btn" [class.active]="selectedCategory === 'all'" (click)="filterByCategory('all')" >Todas</button>
+        @for (category of categories; track category.id) {
+            <button class="filter-btn" [class.active]="selectedCategory === category.name" (click)="filterByCategory(category.name)" >
+                {{ category.name }}
+            </button>
+        }
+    </div>                            
+
     <div class="course-grid">
 
-        @for (course of courses; track course.id) {
+        @for (course of filteredCourses; track course.id) {
             <app-course-card [course]="course"/>
             
         }
        
-
     </div>
 
-    <h1>Cursos Disponibles</h1>
 
-    @if (courses.length === 0) {
+    @if (filteredCourses.length === 0) {
+        <div class="empty-state">
         <p>No hay cursos disponibles actualmente.</p>
+        </div>
+
     }
   </div>
